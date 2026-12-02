@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数智工厂建设招投标商机雷达"
+display_name_en: "Digital Smart Factory Construction Procurement Radar"
+short_description: "查询数智工厂、数字化车间、装备互联、生产系统及集成建设商机"
+description: "查询数智工厂建设招采线索，按工厂级综合建设或实质数字化改造证据区分直接命中、待核验候选与土建机电、单品设备、单套软件、安防弱电及泛信息化噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $digital-smart-factory-construction-procurement-radar 查询数智工厂建设商机，并保留制造场景、装备互联、工业网络、生产系统、数据平台、集成和验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天数智工厂建设项目，先看第1页。"
+  - "查江苏智能工厂、数字化车间、装备互联和生产管理平台建设商机。"
+  - "分析近6个月数智工厂建设中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide digital smart factory construction opportunities from the past 30 days, starting with page one."
+  - "Find smart factory, digital workshop, connected equipment and production management platform opportunities in Jiangsu."
+  - "Analyze six months of digital smart factory construction awards and state the sample and amount basis."
+interface:
+  display_name: "数智工厂建设招投标商机雷达"
+  short_description: "查询数智工厂、数字化车间、装备互联、生产系统及集成建设商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $digital-smart-factory-construction-procurement-radar 查询数智工厂建设商机。"
